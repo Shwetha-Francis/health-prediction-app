@@ -1,0 +1,13 @@
+# Database file (contains patient data — don't upload)
+health_records.db
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/
